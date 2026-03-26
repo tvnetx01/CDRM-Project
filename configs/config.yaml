@@ -1,0 +1,6 @@
+database_type: sqlite
+default_pr_cdm: public
+default_wv_cdm: public
+fqdn: ''
+remote_cdm_secret: ''
+secret_key_flask: secretkey
